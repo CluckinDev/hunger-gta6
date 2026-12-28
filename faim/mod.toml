@@ -1,6 +1,6 @@
 name = "Hunger"
 version = "2.1.0"
-author = "Daimnik"
+author = "CluckinDev"
 description = "Your character gets hungry over time: eat a meal, or recover health and stamina more slowly."
 library = "libfaim.so"
 requires = ["vise"]
